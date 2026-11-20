@@ -1,0 +1,19 @@
+README.md
+  s_29fa61a8741fbe::t_565a64f0b81cab 34,40,42,44,46-50,52-54,56-60,87-93,100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "34e6af942109704568a4b414b8e81d6f0e8396bc",
+  "prompts": {},
+  "sessions": {
+    "s_29fa61a8741fbe": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a1fac4-5b3f-7187-8408-181998bc1bc3",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "Eric Ma <ericmajinglong@gmail.com>"
+    }
+  }
+}
