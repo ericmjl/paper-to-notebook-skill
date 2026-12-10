@@ -1,0 +1,16 @@
+notebooks/__marimo__/pmc13643228_tadf_photocatalysis.html
+  h_923f9eef54c2c1 1-219
+notebooks/__marimo__/umap_mcinnes_2018.html
+  h_923f9eef54c2c1 1-219
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "27f613a079b2f71d8bbdf71ca1197d97ad5e1fda",
+  "prompts": {},
+  "humans": {
+    "h_923f9eef54c2c1": {
+      "author": "Eric Ma <ericmajinglong@gmail.com>"
+    }
+  }
+}
