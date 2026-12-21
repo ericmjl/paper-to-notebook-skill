@@ -22,6 +22,13 @@ uv run scripts/check_quotes.py paper.txt ladder.md
 uv run scripts/check_levels.py ladder.md
 ```
 
+- `zotero_fetch.py` — find a paper in the user's local Zotero library and copy out its PDF, for [`resources/zotero.md`](../resources/zotero.md). `search` lists matching papers. `fetch` writes `paper.pdf`, `zotero_metadata.json` (bibliographic fields only), and `paper.txt` (Zotero's text index, when it has one). It reads from the local API of the Zotero 7+ desktop app, so Zotero must be running on the same computer. It never asks Zotero for the user's notes or annotations. Standard library only.
+
+```bash
+uv run scripts/zotero_fetch.py search "mcinnes umap"
+uv run scripts/zotero_fetch.py fetch UMAP2345 --out work/umap
+```
+
 - `figure_annotation_helper.py` — CLI helper for [`resources/dynamic_figure_annotation.md`](../resources/dynamic_figure_annotation.md): generates a private 100×100 percentage slice grid (`grid`), isolates foreground ink or colored traces to compute centered percentage bounding boxes (`isolate`), and renders a Visual Centering Audit Contact Sheet with center crosshairs (`audit`).
 
 ```bash

@@ -42,7 +42,7 @@ Before the agent writes any cells, it asks which of these components to include.
 | [`SKILL.md`](SKILL.md) | Agent skill entry point (Agent Skills format). |
 | [`assets/`](assets/) | Widgets the agent copies next to a notebook (`PaperQuiz`, `MermaidView`, `ExplainLevels`). |
 | [`resources/`](resources/) | Reference material the agent should read (explanation levels, figure walkthroughs, method diagrams, the quiz, the banner, field maturity) and runnable example notebooks. |
-| [`scripts/`](scripts/) | Helper scripts: the notebook validator; the prose, level, and quote checks that it runs; and a figure-annotation helper. |
+| [`scripts/`](scripts/) | Helper scripts: the notebook validator; the prose, level, and quote checks that it runs; a figure-annotation helper; and a Zotero library lookup. |
 | [`evals/`](evals/) | Promptfoo test cases, a synthetic paper, and runnable marimo fixtures. |
 | [`notebooks/`](notebooks/) | Notebooks generated with the skill. |
 | [`tests/`](tests/) | pytest tests for the validator, the writing checks, and `ExplainLevels`. |
@@ -63,7 +63,7 @@ git clone https://github.com/ericmjl/paper-to-notebook-skill path/to/skills/pape
 
 Optional: `npx skills add ericmjl/paper-to-notebook-skill`.
 
-Give the agent a paper (PDF, URL, or arXiv id). When the notebook is ready, validate it from the skill folder, then open it:
+Give the agent a paper (PDF, URL, or arXiv id), or name one that is already in your Zotero library. See [`resources/zotero.md`](resources/zotero.md) for the one-time Zotero setup. When the notebook is ready, validate it from the skill folder, then open it:
 
 ```bash
 uv run scripts/validate_notebook.py path/to/notebook.py --run

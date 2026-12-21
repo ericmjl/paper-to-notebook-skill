@@ -15,6 +15,7 @@ Reference documents the agent should **read** while planning or building a noteb
 - [`method_diagrams.md`](method_diagrams.md): drawing the paper's method as a hand-drawn ELK Mermaid flowchart whose detail follows the reader's explanation level: stage-graph data, one view per level, readability rules, and a visual check.
 - [`final-quiz.md`](final-quiz.md): what to ask in the end-of-notebook quiz when that component is included, and how to use the `PaperQuiz` widget in `assets/`. Includes the option-length rule: the correct answer must not be the longest option in every question.
 - [`notebook_banner.md`](notebook_banner.md): the banner cell that opens every generated notebook — what goes in it, gradient and hover styling, marimo footguns, and the `data-p2n-banner` marker the validator looks for.
+- [`zotero.md`](zotero.md): taking the paper from the user's local Zotero library with `scripts/zotero_fetch.py`: setup, steps, and what must stay out of a shared notebook.
 - [`tangle_latex_example.py`](tangle_latex_example.py): standalone runnable marimo notebook demonstrating `TangleLatex` (wigglystuff) on the Gaussian density: draggable μ and σ, live Plotly curve, `hide_code=True`. Open with `uvx marimo edit --sandbox resources/tangle_latex_example.py`.
 
 Marimo widget patterns and pitfalls live in the installed skill [`.agents/skills/marimo-notebook-patterns/`](../.agents/skills/marimo-notebook-patterns/SKILL.md), not here.
